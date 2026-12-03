@@ -1,0 +1,40 @@
+How would you design a Kafka testing framework?
+
+Imagine you are responsible for testing an Order Management microservices system.
+
+I would design the framework with five layers:
+
+Kafka event-driven testing architecture
+1. Test Data / Event Producer
+
+Python + confluent-kafka
+
+Generate and publish test events
+
+
+2. Kafka Topics
+
+orders, payments, inventory
+
+Validate messages, partitions and offsets
+
+
+3. Consumer Services
+
+Payment, inventory, shipping
+
+Verify processing and failure handling
+
+
+4. Validation Layer
+
+Pytest + API + SQL
+
+Validate business results, duplicates and ordering
+
+
+5. Reporting and Monitoring
+
+CI/CD + Grafana
+
+Report failures, processing latency and consumer lag
